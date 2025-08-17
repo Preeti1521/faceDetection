@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/*.pkl
+face_recognizer.yml
+Attendance/*.xlsx
+Attendance/*.csv
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/

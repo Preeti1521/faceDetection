@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Attendance Dashboard</title>
+  <link rel="stylesheet" href="frontend/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Attendance Dashboard</h1>
+    <div class="register">
+      <h2>Register Face</h2>
+      <input type="text" id="name" placeholder="Name" />
+      <button id="registerBtn">Register</button>
+      <div id="registerMsg"></div>
+    </div>
+
+    <div class="dashboard">
+      <h2>Today's Attendance</h2>
+      <p>Total Students: <span id="totalStudents">0</span></p>
+      <p>Present Today: <span id="presentToday">0</span></p>
+      <p>Last Marked Time: <span id="lastMarked">--:--</span></p>
+      <button id="refreshBtn">Refresh</button>
+      <table id="attendanceTable">
+        <thead>
+          <tr><th>Name</th><th>Time</th><th>Status</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="exports">
+        <button id="downloadExcel">Download Excel</button>
+        <button id="downloadPDF">Download PDF</button>
+      </div>
+    </div>
+  </div>
+  <script src="frontend/script.js"></script>
+</body>
+</html>
